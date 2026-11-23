@@ -1,0 +1,8 @@
+The p-value is the chance of getting a result this rare, or more extreme, if H0 is true.
+When we calculate the p-value, we assume H0 is true. After computing it, if the p-value
+is less than alpha (0.05), we decide the result is too rare to get if H0 were true, so we
+do not believe H0 and we reject it.
+
+It does not mean H0 is totally impossible.
+For example, if the p-value is 0.03, it does not mean there is only a 3% chance that 
+H0 is true, or a 97% chance that H1 is true, or that the test is 97% accurate.
