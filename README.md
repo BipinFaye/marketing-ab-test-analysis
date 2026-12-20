@@ -35,6 +35,14 @@ Marketing A/B Testing from Kaggle: https://www.kaggle.com/datasets/faviovaz/mark
 
 ![Conversion rate by group](images/conversion_by_group.png)
 
+## Dashboard
+A two-page Power BI dashboard presents the result. Page 1 shows the answer (conversion rates, difference with 95% CI, lift). Page 2 shows the segments and the limits, labelled as descriptive only. The p-value and power come from the Python notebook, not from Power BI.
+
+![Dashboard page 1](images/dashboard_page1.png)
+![Dashboard page 2](images/dashboard_page2.png)
+
+PDF version: [dashboard/ab_test_dashboard.pdf](dashboard/ab_test_dashboard.pdf)
+
 ## Recommendation
 Keep running the ad campaign, as long as the extra cost of ads over the PSA is lower than the value of the extra conversions. The data has no cost or revenue, so this must be checked. Full write-up: [reports/ab_test_report.md](reports/ab_test_report.md)
 
@@ -51,10 +59,11 @@ Keep running the ad campaign, as long as the extra cost of ads over the PSA is l
 ```
 .
 ├── data/          (put marketing_AB.csv here, not included)
-├── images/        (charts)
+├── images/        (charts, dashboard screenshots)
 ├── notebooks/     (ab_test_analysis.ipynb)
 ├── reports/       (ab_test_report.md)
 ├── README.md
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+├── dashboard/     (PDF export; the .pbix file is kept local)
 ```
